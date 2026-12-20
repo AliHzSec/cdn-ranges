@@ -1,0 +1,7 @@
+{
+  "ipRanges": ["192.0.2.0/24"],
+  "ipv6Ranges": ["2001:db8:1::/48"],
+  "res": 0,
+  "res_message": "OK",
+  "debug_info": {"id-info": "fixture"}
+}

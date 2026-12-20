@@ -1,0 +1,4 @@
+# QUIC.cloud edge addresses
+
+192.0.2.10<br />
+2001:db8:f::10<br/>

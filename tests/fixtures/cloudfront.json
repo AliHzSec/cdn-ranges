@@ -1,0 +1,5 @@
+{
+  "CLOUDFRONT_GLOBAL_IP_LIST": ["192.0.2.0/24"],
+  "CLOUDFRONT_REGIONAL_EDGE_IP_LIST": ["2001:db8:4::/48"],
+  "extra": null
+}

@@ -1,0 +1,7 @@
+{
+  "creationTime": "2026-01-01T00:00:00",
+  "prefixes": [
+    {"ipv4Prefix": "192.0.2.0/24"},
+    {"ipv6Prefix": "2001:db8:5::/48"}
+  ]
+}

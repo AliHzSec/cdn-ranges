@@ -1,0 +1,7 @@
+{
+  "updated_at": "2026-01-01T00:00:00Z",
+  "prefixes": [
+    {"prefix": "192.0.2.0/24"},
+    {"prefix": "2001:db8:9::/48", "extra": false}
+  ]
+}

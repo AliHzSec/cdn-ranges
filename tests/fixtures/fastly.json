@@ -1,0 +1,5 @@
+{
+  "addresses": ["192.0.2.0/24", "198.51.100.0/24"],
+  "ipv6_addresses": ["2001:db8::/32"],
+  "future_field": {"ignored": true}
+}

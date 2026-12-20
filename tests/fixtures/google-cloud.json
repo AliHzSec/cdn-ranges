@@ -1,0 +1,8 @@
+{
+  "syncToken": "fixture",
+  "creationTime": "2026-01-01T00:00:00",
+  "prefixes": [
+    {"ipv4Prefix": "192.0.2.0/24", "service": "Google Cloud", "scope": "us-central1"},
+    {"ipv6Prefix": "2001:db8:2::/48", "service": "Google Cloud", "scope": "global", "extra": true}
+  ]
+}

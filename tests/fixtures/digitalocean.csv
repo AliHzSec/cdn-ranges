@@ -1,0 +1,4 @@
+# prefix,country,region,city,postal code
+192.0.2.0/24,US,US-CA,"Santa Clara, North",95054
+
+2001:db8:17::/48,NL,NL-NH,Amsterdam,1098 XH
