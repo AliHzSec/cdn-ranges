@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AzurePublicIpAddresses>
+  <Region Name="test-region">
+    <IpRange Subnet="192.0.2.0/24" />
+    <IpRange Subnet="2001:db8:16::/48" />
+    <FutureElement ignored="true" />
+  </Region>
+</AzurePublicIpAddresses>

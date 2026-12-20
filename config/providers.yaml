@@ -1,0 +1,173 @@
+fetcher:
+  timeout: 45s
+  user_agent: cdn-ranges/1.0 (+https://github.com/AliHzSec/cdn-ranges)
+  max_retries: 2
+  retry_delay: 500ms
+  max_body_bytes: 16777216
+
+providers:
+  - name: fastly
+    enabled: true
+    parser: fastly
+    dataset: cdn
+    sources:
+      - https://api.fastly.com/public-ip-list
+
+  - name: imperva
+    enabled: true
+    parser: imperva
+    dataset: cdn
+    sources:
+      - https://my.imperva.com/api/integration/v1/ips
+
+  - name: google-cloud
+    enabled: false
+    parser: google_cloud
+    dataset: cloud
+    sources:
+      - https://www.gstatic.com/ipranges/cloud.json
+
+  - name: google
+    enabled: false
+    parser: google
+    dataset: cloud
+    sources:
+      - https://www.gstatic.com/ipranges/goog.json
+
+  - name: aws-cloudfront
+    enabled: true
+    parser: cloudfront
+    dataset: cdn
+    sources:
+      - https://d7uri8nf7uskq.cloudfront.net/tools/list-cloudfront-ips
+
+  - name: bing
+    enabled: false
+    parser: bing
+    dataset: crawler
+    sources:
+      - https://www.bing.com/toolbox/bingbot.json
+
+  - name: sotoon
+    enabled: true
+    parser: sotoon
+    dataset: cdn
+    sources:
+      - https://edge.sotoon.ir/ip-list.json
+
+  - name: aws
+    enabled: true
+    parser: aws
+    dataset: cdn
+    sources:
+      - https://ip-ranges.amazonaws.com/ip-ranges.json
+
+  - name: cdn77
+    enabled: true
+    parser: cdn77
+    dataset: cdn
+    sources:
+      - https://prefixlists.tools.cdn77.com/public_lmax_prefixes.json
+
+  - name: microsoft
+    enabled: true
+    parser: microsoft
+    dataset: cdn
+    sources:
+      - https://www.microsoft.com/en-us/download/details.aspx?id=56519
+
+  - name: oracle
+    enabled: false
+    parser: oracle
+    dataset: cloud
+    sources:
+      - https://docs.oracle.com/en-us/iaas/tools/public_ip_ranges.json
+
+  - name: incapsula
+    enabled: true
+    parser: incapsula
+    dataset: cdn
+    sources:
+      - https://my.incapsula.com/api/integration/v1/ips
+
+  - name: quiccloud
+    enabled: true
+    parser: quiccloud
+    dataset: cdn
+    sources:
+      - https://quic.cloud/ips
+
+  - name: cloudflare
+    enabled: true
+    parser: cloudflare
+    dataset: cdn
+    sources:
+      - https://www.cloudflare.com/ips-v4
+      - https://www.cloudflare.com/ips-v6
+
+  - name: cachefly
+    enabled: true
+    parser: cachefly
+    dataset: cdn
+    sources:
+      - https://cachefly.cachefly.net/ips/rproxy.txt
+
+  - name: arvancloud
+    enabled: true
+    parser: arvancloud
+    dataset: cdn
+    sources:
+      - https://napi.arvancloud.ir/cdn/ips/v4
+      - https://napi.arvancloud.ir/cdn/ips/v6
+
+  - name: parspack
+    enabled: true
+    parser: parspack
+    dataset: cdn
+    sources:
+      - https://parspack.com/cdnips.txt
+
+  - name: bunny
+    enabled: true
+    parser: bunny
+    dataset: cdn
+    sources:
+      - https://api.bunny.net/system/edgeserverlist/plain
+      - https://api.bunny.net/system/edgeserverlist/ipv6/plain
+
+  - name: gcore
+    enabled: true
+    parser: gcore
+    dataset: cdn
+    sources:
+      - https://api.gcore.com/cdn/public-ip-list
+
+  # Disabled: the live IPv4 response contains the private prefix 192.168.204.48/28.
+  - name: derak
+    enabled: false
+    parser: derak
+    dataset: cdn
+    sources:
+      - https://api.derak.cloud/public/ipv4
+      - https://api.derak.cloud/public/ipv6
+
+  - name: keycdn
+    enabled: true
+    parser: keycdn
+    dataset: cdn
+    sources:
+      - https://www.keycdn.com/shield-prefixes.json
+
+  - name: microsoft-xml
+    enabled: false
+    parser: microsoft_xml
+    dataset: cloud
+    sources:
+      - https://download.microsoft.com/download/0/1/8/018E208D-54F8-44CD-AA26-CD7BC9524A8C/PublicIPs_20200824.xml
+
+  - name: digitalocean
+    enabled: false
+    parser: digitalocean
+    dataset: cloud
+    sources:
+      - https://digitalocean.com/geo/google.csv

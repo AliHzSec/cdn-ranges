@@ -1,0 +1,13 @@
+{
+  "last_updated_timestamp": "2026-01-01T00:00:00",
+  "regions": [
+    {
+      "region": "us-test-1",
+      "cidrs": [{"cidr": "192.0.2.0/24", "tags": ["OCI"]}]
+    },
+    {
+      "region": "eu-test-1",
+      "cidrs": [{"cidr": "2001:db8:b::/48", "tags": ["OCI", "OSN"], "extra": null}]
+    }
+  ]
+}

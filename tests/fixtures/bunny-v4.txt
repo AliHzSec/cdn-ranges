@@ -1,0 +1,4 @@
+# Bunny IPv4 edge servers
+192.0.2.20
+
+198.51.100.20

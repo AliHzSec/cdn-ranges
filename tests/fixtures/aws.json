@@ -1,0 +1,13 @@
+{
+  "syncToken": "fixture",
+  "createDate": "2026-01-01-00-00-00",
+  "prefixes": [
+    {"ip_prefix": "203.0.113.0/24", "region": "us-east-1", "service": "AMAZON"},
+    {"ip_prefix": "192.0.2.0/24", "region": "GLOBAL", "service": "CLOUDFRONT"},
+    {"ip_prefix": "198.51.100.0/24", "region": "GLOBAL", "service": "CLOUDFRONT_ORIGIN_FACING", "extra": true}
+  ],
+  "ipv6_prefixes": [
+    {"ipv6_prefix": "2001:db8:7::/48", "region": "GLOBAL", "service": "CLOUDFRONT"},
+    {"ipv6_prefix": "2001:db8:8::/48", "region": "GLOBAL", "service": "CLOUDFRONT_ORIGIN_FACING"}
+  ]
+}

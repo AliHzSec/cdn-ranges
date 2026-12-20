@@ -1,0 +1,23 @@
+{
+  "changeNumber": 1,
+  "cloud": "Public",
+  "values": [
+    {
+      "name": "AzureFrontDoor.Frontend",
+      "id": "AzureFrontDoor.Frontend",
+      "properties": {"addressPrefixes": ["192.0.2.0/24", "2001:db8:a::/48"], "extra": "ignored"}
+    },
+    {
+      "name": "AzureFrontDoor.Backend",
+      "properties": {"addressPrefixes": ["198.51.100.0/24"]}
+    },
+    {
+      "name": "AzureFrontDoor.FirstParty",
+      "properties": {"addressPrefixes": ["203.0.113.0/24"]}
+    },
+    {
+      "name": "Storage",
+      "properties": {"addressPrefixes": ["10.0.0.0/8"]}
+    }
+  ]
+}
